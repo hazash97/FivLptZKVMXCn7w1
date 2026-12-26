@@ -101,6 +101,40 @@ The final model produced the following results:
   * min_samples_leaf: 3
   * min_samples_split: 5
 
+## Further observations:
+
+The following additional observations about subscribers/non-subscribers were made during the initial **Data analysis** process:
+
+**Immediate actionables are highligted in bold**
+
+* Age:
+  * The youngest demographics (~25) are most likely to purchase
+  * The likelihood of becoming a customer generally decays with age
+* Job:
+  * Students are markedly more likely to sign up than any other category
+* Marital status:
+  * Single and divorced contacts are more likely to sign up
+* Maximum level of education:
+  * Increased education level correlates somewhat with increased likelihood of subscribing
+* Credit in default:
+  * Contacts who do not have credit in default are somewhat more likely to sign up
+* Loans:
+  * Contacts without a loan (housing or personal) are more likely to sign up
+* Method of contact:
+  * The 'unknown' category is meaningfully less populated with 'yes' outcomes
+* Day of the month when last contacted:
+  * **Those who were contacted on the first, tenth or thirtieth day of the month are noticeably more likely to sign up**
+   * This could coincide with days of the month where individuals' finances are more certain or stable (e.g. where salaries or bills are paid out)
+   * **Increasing outreach on these days and decreasing outreach on others** is a finding which can be investigated and actioned immediately
+* Month when last contacted:
+  * **Some months (e.g. May) see a high volume of calls, but do not necessarily translate to better success rates**
+   * Conversely, **February and April see a low volume of calls, but a much better success rate**
+  * **Readjusting efforts in each month to complement relative success rates** (e.g. reducing calls in May and increasing them in February and April) may improve the overall success rate of the company's calls
+* Number of times contacting this client (campaign):
+  * The odds of becoming a customer reliably decrease with each interaction
+   * This conclusion can only be confidently drawn for 1-7 calls (statistically significant range)
+   * This observation assumes calls after the final conversion to customer are not counted in the total (i.e. the number of calls is the exact number required to convert the customer)
+
 # Part 2: Understanding customer personas
 
 The goal of this section was to understand the demographics that exist for those customers who do subscribe (y=1), such that the company can hone their marketing efforts. In conjunction with the work in Part 1, the company may know not only who is likely to subscribe, but what kind of motivations they may have for doing so (and what services might appeal to them most).
